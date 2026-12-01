@@ -16,6 +16,9 @@
   <img alt="SQLite" src="https://img.shields.io/badge/SQLite-135A79?style=flat-square">
   <img alt="Rust" src="https://img.shields.io/badge/Rust-8F493F?style=flat-square">
   <img alt="Python" src="https://img.shields.io/badge/Python-3572A5?style=flat-square">
+  <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square">
+  <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=flat-square">
+  <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-287A56?style=flat-square">
 </p>
 
 ## 关于我 / About
