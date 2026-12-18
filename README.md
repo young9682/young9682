@@ -8,7 +8,8 @@
 <p align="center">
   <a href="https://github.com/BBT-Lab">SSPU-AILAB | 超级棒棒糖</a> ·
   <a href="https://github.com/young9682?tab=repositories">公开仓库 / Repositories</a> ·
-  <a href="https://gitcode.com/young86y">AtomGit</a>
+  <a href="https://gitcode.com/young86y">AtomGit</a> ·
+  <a href="https://afdian.com/a/young86">爱发电 / Afdian</a>
 </p>
 
 <p align="center">
